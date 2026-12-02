@@ -2,7 +2,6 @@
 title: "GRAIT: A GitHub-Native Workflow for AI-Augmented Software Development"
 date: 2026-11-25T13:05:28+01:00
 description: "GRAIT brings engineering discipline to AI-assisted development through a repository-native workflow for issues, testing, implementation, pull requests, and human approval."
-draft: true
 categories:
   - AI
   - Programming
